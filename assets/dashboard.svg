@@ -1,0 +1,7 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="420" rx="24" fill="#f8fafc"/>
+<rect x="40" y="40" width="560" height="60" rx="10" fill="#fff" stroke="#e5e7eb"/>
+<rect x="60" y="60" width="140" height="20" rx="10" fill="#c7d2fe"/>
+<rect x="40" y="120" width="560" height="240" rx="10" fill="#fff" stroke="#e5e7eb"/>
+<polyline points="60,320 120,260 180,280 240,220 300,260 360,180 420,200 480,150 540,200" stroke="#0e76fd" stroke-width="4" fill="none"/>
+</svg>

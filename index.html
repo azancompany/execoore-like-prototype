@@ -1,0 +1,209 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>نموذج أولي — موقع تقني بأسلوب Execoore</title>
+  <meta name="description" content="نموذج أولي سريع بالعربية (RTL) مستوحى من قالب Execoore." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- شريط علوي -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">TechCo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">الخدمات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">المزايا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">الباقات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+        </ul>
+        <a class="btn btn-sm btn-brand" href="#contact">اطلب عرض سعر</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- هيرو -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold mb-3">تقنيات تُسرّع تجربة المستخدم لديك</h1>
+          <p class="lead text-secondary mb-4">حلول برمجية وصناعية مدعومة بالبيانات لتحسين السلامة والكفاءة.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a class="btn btn-brand btn-lg" href="#contact">جرّب الآن</a>
+            <a class="btn btn-outline-secondary btn-lg" href="#features">تعرّف على المزايا</a>
+          </div>
+          <div class="row row-cols-2 row-cols-sm-4 g-3 mt-4">
+            <div class="col"><div class="stat">47+</div><div class="text-muted">دول</div></div>
+            <div class="col"><div class="stat">110+</div><div class="text-muted">عملاء</div></div>
+            <div class="col"><div class="stat">250+</div><div class="text-muted">مشاريع</div></div>
+            <div class="col"><div class="stat">30+</div><div class="text-muted">فريق</div></div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img class="img-fluid" src="assets/hero.svg" alt="حلول تقنية" loading="eager">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- شعارات عملاء -->
+  <section class="py-4 border-bottom bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-center flex-wrap gap-4 opacity-75 small">
+        <img src="assets/logo1.svg" alt="شريك 1" height="28">
+        <img src="assets/logo2.svg" alt="شريك 2" height="28">
+        <img src="assets/logo3.svg" alt="شريك 3" height="28">
+        <img src="assets/logo4.svg" alt="شريك 4" height="28">
+      </div>
+    </div>
+  </section>
+
+  <!-- خدمات -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">خدماتنا</h2>
+        <p class="text-secondary">من الاستشارات إلى التكامل التقني والتشغيل.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 border rounded-3 h-100">
+            <div class="feature-icon mb-3">🔒</div>
+            <h5 class="fw-semibold mb-2">أمن وامتثال</h5>
+            <p class="mb-0 text-secondary">حلول أمن معلومات صناعية وامتثال للمعايير.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 border rounded-3 h-100">
+            <div class="feature-icon mb-3">🧠</div>
+            <h5 class="fw-semibold mb-2">تحليلات وذكاء</h5>
+            <p class="mb-0 text-secondary">لوحات مؤشرات، تنبؤات، وتحسين الأداء.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 border rounded-3 h-100">
+            <div class="feature-icon mb-3">🔗</div>
+            <h5 class="fw-semibold mb-2">تكامل الأنظمة</h5>
+            <p class="mb-0 text-secondary">ربط المنصات والـ APIs وتدفق البيانات.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- مزايا -->
+  <section id="features" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <img class="img-fluid rounded" src="assets/dashboard.svg" alt="لوحة تحكم" loading="lazy">
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">مزايا الحل</h2>
+          <ul class="list-unstyled text-secondary">
+            <li class="mb-2">أتمتة مهام حرجة وخفض الأخطاء البشرية.</li>
+            <li class="mb-2">تكامل سلس مع أنظمة المؤسسة الحالية.</li>
+            <li class="mb-2">تقارير لحظية ومؤشرات قياس قابلة للتخصيص.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تسعير -->
+  <section id="pricing" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">الباقات</h2>
+        <p class="text-secondary">اختر الخطة المناسبة لحجم عملك.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="border rounded-3 p-4 h-100">
+            <h6 class="text-uppercase text-muted">أساسية</h6>
+            <div class="display-6 fw-bold my-2">0 ر.س</div>
+            <ul class="list-unstyled small text-secondary">
+              <li>دعم أساسي</li><li>مزايا محدودة</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-secondary w-100">ابدأ الآن</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="border rounded-3 p-4 h-100 position-relative">
+            <span class="position-absolute top-0 start-0 translate-middle badge bg-success">الأكثر طلباً</span>
+            <h6 class="text-uppercase text-muted">احترافية</h6>
+            <div class="display-6 fw-bold my-2">499 ر.س</div>
+            <ul class="list-unstyled small text-secondary">
+              <li>كل مزايا الأساسية</li><li>تكامل API</li><li>دعم أولوية</li>
+            </ul>
+            <a href="#contact" class="btn btn-brand w-100">اختر الخطة</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="border rounded-3 p-4 h-100">
+            <h6 class="text-uppercase text-muted">مؤسسية</h6>
+            <div class="display-6 fw-bold my-2">مخصص</div>
+            <ul class="list-unstyled small text-secondary">
+              <li>تخصيص كامل</li><li>اتفاقية مستوى خدمة</li><li>تدريب وفريق مخصص</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-secondary w-100">اطلب عرض سعر</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">تواصل معنا</h2>
+          <p class="text-secondary">سجّل بياناتك وسنعاودك خلال 24 ساعة.</p>
+          <form class="row g-3" onsubmit="return sendDemo(event)">
+            <div class="col-md-6">
+              <label class="form-label">الاسم</label>
+              <input id="name" type="text" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">البريد</label>
+              <input id="email" type="email" class="form-control" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label">الرسالة</label>
+              <textarea id="msg" class="form-control" rows="4"></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-brand">إرسال</button>
+              <span id="formStatus" class="ms-3 small text-success d-none">تم الإرسال (تجريبي)</span>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <iframe class="w-100 rounded border" style="height: 360px;" src="https://maps.google.com/maps?q=Ras%20Al%20Khair&t=&z=11&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-wrap gap-3 justify-content-between align-items-center">
+      <div>© <span id="year"></span> TechCo</div>
+      <ul class="list-inline m-0">
+        <li class="list-inline-item"><a class="link-light text-decoration-none" href="#">سياسة الخصوصية</a></li>
+        <li class="list-inline-item"><a class="link-light text-decoration-none" href="#">الشروط</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
